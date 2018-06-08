@@ -1,1 +1,1 @@
-InterSharp uses the csharp dictionary to store your variables, two to be precise, one to store strings and one to store numbers as decimal.
+InterSharp uses the csharp dictionary to store your variables, three to be precise, one to store strings, one to store integers and one to store numbers as decimal
